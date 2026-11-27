@@ -35,7 +35,7 @@ The Team Captains seek the Canvas Board’s approval of the proposed risk treatm
 
 Additionally, it is discussed how a risk may be relevant to other teams and whether they can collaborate on certain measures (or whether another team has a better solution).
 
-## Questions for the Risk Board
+## Questions for the Canvas Board
 
 The questions from the Team Captains to the Canvas Board vary based on the different categories.
 
@@ -43,7 +43,7 @@ The questions from the Team Captains to the Canvas Board vary based on the diffe
 
 **Risks to be transferred:** the team wants these risks to be addressed but cannot do so itself. They seek a commitment that another team/department will take measures (with a concrete timeline).
 
-In both cases, the Risk Board can decide that a risk is to be accepted. This may be frustrating for the team in question but clarifies the responsibilities regarding the risk and any consequences.
+In both cases, the Canvas Board can decide that a risk is to be accepted. This may be frustrating for the team in question but clarifies the responsibilities regarding the risk and any consequences.
 
 **Risks to be accepted:** the team believes a risk is acceptable (or that it is simply not feasible or practical to take measures). They seek confirmation from the Canvas Board that the risk is acceptable.
 

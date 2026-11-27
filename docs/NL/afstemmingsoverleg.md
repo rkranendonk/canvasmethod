@@ -35,7 +35,7 @@ De Team Captains vragen akkoord van het Canvas Board op de voorgestelde risicobe
 
 Tevens wordt bekeken hoe een risico relevant is voor andere teams en of men samen op kan trekken in bepaalde maatregelen (of dat een ander team een betere oplossing heeft).
 
-## Vraagstelling richting het Risk Board
+## Vraagstelling richting het Canvas Board
 
 De vraagstelling van de Team Captains richting het Canvas Board is voor de verschillende categorieën als volgt.
 
@@ -43,7 +43,7 @@ De vraagstelling van de Team Captains richting het Canvas Board is voor de versc
 
 **Over te dragen risico’s:** het team wil dat deze risico’s aangepakt worden, maar kan dat niet zelf. Men vraagt een toezegging dat een ander team/afdeling maatregelen zal treffen (met een concreet tijdspad).
 
-Het Risk Board kan in beide gevallen besluiten dat een risico geaccepteerd wordt. Dit kan frustrerend zijn voor het betreffende team, maar geeft wel duidelijkheid over verantwoordelijkheden m.b.t. het risico en de eventuele gevolgen ervan.
+Het Canvas Board kan in beide gevallen besluiten dat een risico geaccepteerd wordt. Dit kan frustrerend zijn voor het betreffende team, maar geeft wel duidelijkheid over verantwoordelijkheden m.b.t. het risico en de eventuele gevolgen ervan.
 
 **Te accepteren risico’s:** het team is van mening dat een risico acceptabel is (of dat het simpelweg praktisch niet mogelijk of haalbaar is maatregelen te treffen). Men vraagt van het Canvas Board de bevestiging dat het risico acceptabel is.
 
