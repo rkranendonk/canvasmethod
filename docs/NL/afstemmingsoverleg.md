@@ -1,6 +1,6 @@
 # Afstemmingsoverleg
 
-In het Afstemmingsoverleg komen de Team Captains samen de Canvas Board, om risico’s en maatregelen te bespreken. Het Afstemmingsoverleg wordt georganiseerd nadat alle teams de Workshop Maatregelen hebben afgerond.
+Het Afstemmingsoverleg vindt plaats nadat alle teams de Workshop Maatregelen hebben afgerond. Hierin komen de Team Captains samen met het Canvas Board om risico’s en maatregelen te bespreken en eigenaarschap toe te wijzen.
 
 ## Doel
 
@@ -15,7 +15,7 @@ Dit Risicobehandelplan vormt de grondslag voor een implementatieplan.
 Bij het Afstemmingsoverleg zitten de volgende partijen aan:
 
 * de Team Captains
-* het [#canvas-board](rollen.md#canvas-board "mention")
+* het [Canvas Board](rollen.md#het-canvas-board)
 * een Facilitator
 
 De Team Captains presenteren de risico's namens hun teams, het Canvas Board neemt besluiten, de Facilitator leidt het overleg.

@@ -1,6 +1,6 @@
 # Alignment Meeting
 
-In the Alignment Meeting, the Team Captains meet with the Canvas Board to discuss risks and measures. The Alignment Meeting is organized after all teams have completed the Measures Workshop.
+The Alignment Meeting is held after all teams have completed the Measures Workshop. In this meeting the Team Captains meet with the Canvas Board to discuss risks and measures, and assign ownership.
 
 ## Objective
 
@@ -15,7 +15,7 @@ This Risk Treatment Plan serves as the basis for an implementation plan.
 The following parties participate in the Alignment Meeting:
 
 * the Team Captains
-* the [#canvas-board](roles.md#canvas-board "mention")
+* the [Canvas Board](roles.md#the-canvas-board)
 * a Facilitator
 
 The Team Captains present the risks on behalf of their teams, the Canvas Board makes decisions, and the Facilitator leads the meeting.

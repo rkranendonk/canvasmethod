@@ -73,4 +73,4 @@ For a deeper analysis, **Risk Cards** can be used. These cards include:
 * An estimate of probability and impact (financial, reputation, continuity)
 * Risk score (PxI)
 * Risk treatment (see above)
-* Transfer to … (to be determined in the [afstemmingsoverleg.md](../afstemmingsoverleg.md "mention"))
+* Transfer to … (to be determined in the [Alignment Meeting](../alignmentmeeting.md))

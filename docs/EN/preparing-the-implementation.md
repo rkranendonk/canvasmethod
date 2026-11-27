@@ -1,2 +1,0 @@
-# Voorbereiden van de implementatie
-
