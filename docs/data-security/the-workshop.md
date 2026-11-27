@@ -4,6 +4,8 @@
 
 The workshop always kicks off with the Data Discovery Canvas. The goal of this canvas is to visualize all data that needs to be classified.
 
+<figure><img src=".gitbook/assets/Data Discovery Canvas.png" alt="The Data Discovery Canvas"><figcaption><p>The Data Discovery Canvas</p></figcaption></figure>
+
 **Process**
 During the analysis of the process, the different steps are mapped out. This begins with identifying each individual step required to complete the process. These steps are then written on Post-its, so they can be easily moved and rearranged. These Post-its are affixed to a canvas, which provides a visual representation of the process. This helps with the following steps.
 
@@ -16,6 +18,8 @@ In this step, all data must be described. These are often documents such as Word
 ## Data Classification Canvas
 
 This canvas is used for classifying information into one of four classification levels and describing measures per classification level.
+
+<figure><img src=".gitbook/assets/Data Classification Canvas.png" alt="The Data Classification Canvas"><figcaption><p>The Data Classification Canvas</p></figcaption></figure>
 
 **Impact of Breach**
 Classifying data is essential to be able to take the right security measures and ensure the integrity and confidentiality of information. Determine the classification level for each document type or data element according to the following classification levels:

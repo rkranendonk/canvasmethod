@@ -1,13 +1,13 @@
 # Preparation
 
-* Drawing up/requesting the list of participants (names, email addresses, and roles/functions, possibly working language)
-* Printing Canvas, gathering Post-its and markers.
-* Determining the scope (if necessary, see below)
+* Draw up or request the list of participants (names, email addresses, and roles/functions, possibly working language)
+* Print the canvases, gathering Post-its and markers.
+* Determine the scope (if necessary, see below)
 * Facilities:
     * A space where we fit and can move around a bit. Preferably no static U-shaped setup.
     * Laptops can stay at home!
     * A screen to display a presentation (USB-C, HDMI, or wireless casting).
-* Inviting participants and providing preliminary information.
+* Invite participants and provide preliminary information.
 
 ## Scope
 
