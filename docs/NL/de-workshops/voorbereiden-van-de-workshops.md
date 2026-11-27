@@ -2,11 +2,12 @@
 
 1. Opstellen/opvragen van de deelnemerslijst (namen, mailadressen en rollen/functies, evt. voertaal)
 2. Bepalen van de scope (indien nodig, zie hieronder)
-3. Faciliteiten:
+3. Uitprinten van de canvassen op A3 of groter: [download de ISMS-canvassen (PDF)](https://github.com/rkranendonk/canvasmethod/raw/main/CMIS%20-%20ISMS%20canvases%20v1.9%20NL.pdf)
+4. Faciliteiten:
    * een ruimte waar we in passen en ook nog een beetje kunnen bewegen. liever geen statische U-vorm opstelling
    * laptops mogen thuis blijven!
    * een scherm om een presentatie op te tonen (usb-c, HDMI of wireless casting)
-4. Uitnodigen van de deelnemers, en verschaffen van voorinformatie - hieronder is een voorbeeld opgenomen van een uitnodiging.
+5. Uitnodigen van de deelnemers, en verschaffen van voorinformatie - hieronder is een voorbeeld opgenomen van een uitnodiging.
 
 ## Scope
 

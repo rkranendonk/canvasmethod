@@ -2,11 +2,12 @@
 
 1. Compile/request the participant list (names, email addresses, and roles/functions, including preferred language if applicable)
 2. Define the scope (if necessary, see below)
-3. Facilities:
+3. Print the canvases on A3 or larger: [download the ISMS canvases (PDF)](https://github.com/rkranendonk/canvasmethod/raw/main/CMIS%20-%20ISMS%20canvases%20v1.9%20EN.pdf)
+4. Facilities:
    * a room large enough to accommodate everyone and allow for some movement; preferably no static U-shaped setup
    * leave laptops at home!
    * a screen for presenting (USB-C, HDMI, or wireless casting)
-4. Invite participants and provide preliminary information – an example invitation is provided below.
+5. Invite participants and provide preliminary information – an example invitation is provided below.
 
 ## Scope
 

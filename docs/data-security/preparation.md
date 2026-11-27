@@ -1,7 +1,7 @@
 # Preparation
 
 * Draw up or request the list of participants (names, email addresses, and roles/functions, possibly working language)
-* Print the canvases, gathering Post-its and markers.
+* Print the canvases, gathering Post-its and markers. [Download the Data Security canvases (PDF)](https://github.com/rkranendonk/canvasmethod/raw/main/CMIS%20-%20Data%20Security%20canvases%20v0.3%20EN.pdf)
 * Determine the scope (if necessary, see below)
 * Facilities:
     * A space where we fit and can move around a bit. Preferably no static U-shaped setup.
